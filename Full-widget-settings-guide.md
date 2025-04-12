@@ -257,7 +257,9 @@ Options:
 	- If you plan on traveling in time, please do not use the widget before `January 1st 1970`
 
 By default:
+
 Input: `shortWeekday month dd year hours12:minutes:seconds AMPM`
+
 Output: `Sat April 12 2025 01:58:20 PM`
 
 # Goals
