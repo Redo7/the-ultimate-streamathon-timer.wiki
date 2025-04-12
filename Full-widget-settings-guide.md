@@ -23,7 +23,7 @@ The scale/size of the widget
 `Font name: (fonts.google.com)`
 Name of the font you want the widget to use.
 
-Only fonts listen on [Google Fonts](https://fonts.google.com/) will work.
+Only fonts listed on [Google Fonts](https://fonts.google.com/) will work.
 
 Do note some fonts have only 1 weight, meaning that you won't be able to change it with any of the `XYZ font weight` fields.
 
