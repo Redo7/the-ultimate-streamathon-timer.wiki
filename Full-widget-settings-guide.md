@@ -365,18 +365,22 @@ The amount of time to add per the `Min. Raid amount:` field
 
 When disabled, the widget will add `X` amount of time for each `Y` event amount
 
-E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits.
+E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits. So, if someone donates 250 bits, 2 minutes will be added, and the 50 bits will be ignored.
 
 When enabled, there is no minimum amount that will add a time. Instead the widget will add a fraction of the time for the fraction of the `Min. XYZ amount` field.
 
 E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute and 30 Seconds for 150 Bits, 1 Minute for 100 Bits, 30 seconds for 50 Bits, 15 seconds for 25 bits, [...]
 
 `Use fractions for tips`
+
 `Use fractions for cheers`
+
 `Use fractions for raids`
 
 `Min. Tip amount:`
+
 `Min. Cheer amount:`
+
 `Min. Raid amount:`
 
 # Info chart
@@ -397,25 +401,35 @@ How thick should the `info chart` font be?
 
 ### Labels
 
-Labels for each of the events
+###### Labels for each of the events
 
 `Follow label`
+
 `Tier 1 label`
+
 `Tier 2 text`
+
 `Tier 3 label`
+
 `Prime label`
+
 `Tip label`
+
 Variables:
 - `<currency>` -The currency of your StreamElements account. The type it displays is controlled by `User currency display` field
 - `<amount>` - Amount in `Min. Raid amount` field
+
 `Bits / Cheers label`
-Variables:
-- `<amount>` - Amount in `Min. Raid amount` field
-`Raid label`
+
 Variables:
 - `<amount>` - Amount in `Min. Raid amount` field
 
-Labels for each of the event descriptions
+`Raid label`
+
+Variables:
+- `<amount>` - Amount in `Min. Raid amount` field
+
+###### Labels for each of the event descriptions
 
 Variables:
 - `<time>` - The amount of time the event adds
