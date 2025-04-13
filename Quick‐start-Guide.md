@@ -1,15 +1,15 @@
 Here is a quick list of the fields you need to change in order to get the widget running ASAP
 
 ### Contents:
-1. [Settings Setup](#settings-setup)
+1. [Settings](#settings-setup)
     - To read the full settings overview, read the [📃 Full widget settings guide](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide)
 2. [How to add goals](#how-to-add-goals)
 3. [Default commands](#default-commands)
 4. [Minimal customization (Theming)](#minimal-customization)
 
 <a name="settings-setup"></a>
-# 1. Settings Setup
-
+# 1. Settings
+# Setup
 `Start time: (min)` - The time the countdown starts
 
 `Alignment:` `Left` `Center` `Right` - Which side of the bounding box should the widget be aligned to?
