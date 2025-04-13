@@ -218,7 +218,6 @@ The preference is saved. Meaning next time the widget is loaded it should automa
 # End time
 `Show end time`
 
-
 `End time label`
 End time title label
 
