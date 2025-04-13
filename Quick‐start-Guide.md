@@ -2,7 +2,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 
 ### Contents:
 1. [Settings Setup](#settings-setup)
-  - To read the full settings overview, read the [📃 Full widget settings guide](../Full-widget-settings-guide)
+    - To read the full settings overview, read the [📃 Full widget settings guide](../Full-widget-settings-guide)
 2. [How to add goals](#how-to-add-goals)
 3. [Default commands](#default-commands)
 4. [Minimal customization (Theming)](#minimal-customization)
