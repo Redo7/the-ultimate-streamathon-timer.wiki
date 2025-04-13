@@ -73,21 +73,11 @@ The value in the field is minutes, but you can use fractions to add the time in 
 
 ### Fractions
 
-When disabled, the widget will add `X` amount of time for each `Y` event amount
+By default, the widget will add (for example) `1.5` Minutes if somebody donates `150 bits`, and the `Min. Cheer amount:` is set to `100`. Likewise it would add 30 Seconds if somebody donated `50 bits`
 
-E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits. So, if someone donates 250 bits, 2 minutes will be added, and the 50 bits will be ignored.
+This can be changed to only add full amounts by disabling the appropriate `Use fractions for XYZ` toggle. If disabled, the widget would add (for example) 1 Minute if somebody donated `150 bits`, and no time would be added for any amount below `Min. Cheer amount:`
 
-When enabled, there is no minimum amount that will add a time. Instead the widget will add a fraction of the time for the fraction of the `Min. XYZ amount` field.
-
-E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute and 30 Seconds for 150 Bits, 1 Minute for 100 Bits, 30 seconds for 50 Bits, 15 seconds for 25 bits, [...]
-
-- `Use fractions for tips`
-- `Use fractions for cheers`
-- `Use fractions for raids`
-
-- `Min. Tip amount:`
-- `Min. Cheer amount:`
-- `Min. Raid amount:`
+If you'd like to know how fractions exactly work within the widget, you can find it in this section of the [📃 Full widget settings guide: Fractions](../Full-widget-settings-guide#fractions)
 <a name="how-to-add-goals"></a>
 # 2. How to add goals
 <a name="unique-anchor-name"></a>
@@ -166,3 +156,21 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 - `!totals` - Toggled the total amounts of event
 <a name="minimal-customization"></a>
 # 4. Minimal customization (Theming)
+The widget comes with a few pre-set themes, as well as a custom theme editor.
+
+To change the theme:
+1. Click on the widget.
+	- Either on the overlay, or in the layers panel in the sidebar
+2. Select `Settings`
+3. Expand the `Theme` tab
+4. Change the `Theme` dropdown to your desired theme
+
+To create your own theme:
+1. Follow the steps above, besides the `4.`
+2. Change the `Theme` to `Custom`
+
+By default, the `Custom` theme will resemble the `Default` one. But the difference is that you can use the color swatches and fields below to adjust it's colors.
+
+Simply click on the colored circle next to the field you want to edit and a color picker should pop up.
+
+If you'd like to know what each field changes you can find it in this section of the [📃 Full widget settings guide: Theme](../Full-widget-settings-guide#theme)
