@@ -2,7 +2,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 
 ### Contents:
 1. [Settings Setup](#settings-setup)
-    - To read the full settings overview, read the [📃 Full widget settings guide](../Full-widget-settings-guide)
+    - To read the full settings overview, read the [📃 Full widget settings guide](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide)
 2. [How to add goals](#how-to-add-goals)
 3. [Default commands](#default-commands)
 4. [Minimal customization (Theming)](#minimal-customization)
@@ -155,7 +155,7 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 - `!endtime` - Toggles the time the marathon will end at if the current countdown were to run out.
 - `!totals` - Toggled the total amounts of event
 <a name="minimal-customization"></a>
-# 4. Minimal customization (Theming)
+# 4. Minimal customization
 The widget comes with a few pre-set themes, as well as a custom theme editor.
 
 To change the theme:
@@ -174,3 +174,13 @@ By default, the `Custom` theme will resemble the `Default` one. But the differen
 Simply click on the colored circle next to the field you want to edit and a color picker should pop up.
 
 If you'd like to know what each field changes you can find it in this section of the [📃 Full widget settings guide: Theme](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#theme)
+
+You can also change some of the animations in the `Animations` group.
+
+For more information read  [📃 Full widget settings guide: Animations](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#animations)
+
+If you don't already have a widget for alerts and would like the widget to show a pop-up  and/or make a sound when it receives an alert. Then you can toggle alerts in the `Alerts` group, and upload your own sounds in the `Sounds` group.
+
+References:
+- [📃 Full widget settings guide: Alerts](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#alerts)
+- [📃 Full widget settings guide: Sound](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#sound)
