@@ -1,1 +1,165 @@
-Todo
+Here is a quick list of the fields you need to change in order to get the widget running ASAP
+
+### Contents:
+1. [Settings Setup](#settings-setup)
+2. [How to add goals](#how-to-add-goals)
+3. [Default commands](#default-commands)
+4. [Minimal customization (Theming)](#minimal-customization)
+
+<a name="settings-setup"></a>
+# 1. Settings Setup
+
+`Start time: (min)` - The time the countdown starts
+
+`Alignment:` `Left` `Center` `Right` - Which side of the bounding box should the widget be aligned to?
+
+The widget may appear in an "expanded" state depending on a few factors like incoming alerts, or the display of the info chart, which when setup incorrectly may result in clipping the contents on stream.
+
+If you want to display the widget on the left side of the screen, set this dropdown to `Left`.  
+If the widget is nowhere near the edge of the screen you can leave it at `Center`
+# Commands
+
+Commands are specific messages sent in your Twitch chat.
+
+`Viewer commands:` - Which commands should be made available for **ANY** viewer to use?
+
+> [!WARNING]
+> Do not put any important commands in the `Viewer commands` field! I am not responsible for any havoc this may cause.
+
+`Moderator commands:` - Which commands should be made available for moderators to use?
+# Goal additions
+
+The amounts of points to add to the current goal counter when any of the listed events occur.
+
+- `Follow:`
+- `Tier 1:`
+- `Tier 2:`
+- `Tier 3:`
+- `Prime:`
+- `Tip:`
+- `Cheer:`
+- `Raid:`
+
+`Save Points`
+
+> [!IMPORTANT]
+> Make sure you click the `Save Points` button to save the changes you made.
+> If you save just the overlay the changes WILL NOT be committed
+
+# Time additions
+
+The amount of minutes to add to the countdown when any of the listed events occur.
+
+The value in the field is minutes, but you can use fractions to add the time in seconds. E.g. `0.5` = `30 Seconds`
+
+- `Follow:
+- `Tier 1:`
+- `Tier 2:`
+- `Tier 3:`
+- `Prime:`
+- `Tip: (min amount field)`
+	- The amount of time to add per the `Min. Tip amount:` field
+- `Cheer: (min amount field)`
+	- The amount of time to add per the `Min. Cheer amount:` field
+- `Raid: (min amount field)`
+	- The amount of time to add per the `Min. Raid amount:` field
+
+`Save Times`
+
+> [!IMPORTANT]
+> Make sure you click the `Save Times` button to save the changes you made.
+> If you save just the overlay the changes WILL NOT be committed
+
+### Fractions
+
+When disabled, the widget will add `X` amount of time for each `Y` event amount
+
+E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits. So, if someone donates 250 bits, 2 minutes will be added, and the 50 bits will be ignored.
+
+When enabled, there is no minimum amount that will add a time. Instead the widget will add a fraction of the time for the fraction of the `Min. XYZ amount` field.
+
+E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute and 30 Seconds for 150 Bits, 1 Minute for 100 Bits, 30 seconds for 50 Bits, 15 seconds for 25 bits, [...]
+
+- `Use fractions for tips`
+- `Use fractions for cheers`
+- `Use fractions for raids`
+
+- `Min. Tip amount:`
+- `Min. Cheer amount:`
+- `Min. Raid amount:`
+<a name="how-to-add-goals"></a>
+# 2. How to add goals
+<a name="unique-anchor-name"></a>
+You can add as many goals as you want. And there are two ways to do it.
+
+### 1. Through fields (widget settings)
+1. Select the widget in the overlay
+2. In the sidebar on the left select "Settings"
+3. Find the `Goals` group
+4. In the `Goal amount: (points)` field put the amount of points you want the goal to have.
+5. In the `Goal text:` field add the description of the goal
+6. Click the `Add / Update Goal` to add it.
+	- If you want to edit a goal you've already added, simply put it's goal number in the `Goal amount: (points)` field. Input the new description in the `Goal text:` field. And click `Add / Update Goal` again.
+	- Deleting a goal is very similar. You just put it's goal number in the `Goal amount: (points)` field, and hit `Delete Goal`
+
+### 2. Via Chat Commands
+1. Go to your Twitch chat.
+	- If you're a moderator who is setting the widget up for the streamer, you need to go to the streamer's chat, and make sure you have access to the relevant commands via the `Moderator commands:` field in the `Commands` group.
+2. Send the `!goal` `add` `<goal amount>` `<description>` command
+	- Replace `<goal amount>` with the amount you want the goal to be
+	- Replace `<description>` with the text you want it to have
+	- Example: `!goal` `add` `10` `Chat chooses my PFP for a week`
+	- If you've changed the command aliases in the `Commands` groups, then you have to use the ones you put in.
+		- **If you removed the default ones then the command will not work!**
+	- If you want to edit a goal you've already added, simply use the `!goal` `edit` `<goal amount>` `<description>`  command.
+	- Deleting a goal is very similar. You just send the `!goal` `delete` `<goal amount>` command.
+
+When adding or deleting a goal, there are 2 things to remember:
+1. If a goal with the `<goal amount>` doesn't exist, it will be created instead.
+2. If a goal with the `<goal amount>` already exists, it will be edited instead.
+
+This goes for both the widget settings and command methods.
+
+To view all the goals you have added simply send the `!goals` `all` command in the chat.
+> [!NOTE]
+> This will only show goals that weren't fulfilled. In case you're adding goals mid-marathon and are wondering why the earlier goals aren't shown.
+<a name="default-commands"></a>
+# 3. Default commands list:
+- `!start` - Starts the timer
+- `!pause` - Pauses the timer. Time / point additions still work.
+	- Subcommands:
+		- `!pause` `additions` - Pauses time / point additions. The timer is still running.
+		- `!pause` `all` - Pauses time / point additions and the timer.
+- `!time`
+	- Subcommands:
+		- `!time` `add` `<options>`
+		- `!time` `+` `<options>`
+		- `!time` `sub` `<options>`
+		- `!time` `-` `<options>`
+	- Options:
+		- `d` - Days
+		- `hr` - Hours
+		- `h` - Hours
+		- `min` - Minutes
+		- `m` - Minutes
+		- `sec` - Seconds
+		- `s` - Seconds
+	- Example usage:
+		- `!time` `<subcommand>` `<options>`
+		- `!time` `add` `1h30m`
+- `!goals` - Expands / collapses the goals above the countdown.
+	- Subcommands:
+		- `!goals` `all` - Shows all remaining goals in it's own scrollable window
+- `!goal` - Goal handling
+	- Subcommands:
+		- `!goal` `add` `<goal amount>` `<description>` - Adds a goal with the amount and description provided
+		- `!goal` `edit` `<goal amount>` `<description>` - Edits the description of the `<goal amount>` goal.
+		- `!goal` `delete` `<goal amount>`
+	- Example usage:
+		- `!goal` `add` `10` `Chat choses my PFP for a week`
+		- `!goal` `edit` `10` `Chat chooses my PFP for a week`
+		- `!goal` `delete` `10`
+		- 
+- `!additions` - Toggles the info chart containing time and point additions
+- `!endtime` - Toggles the time the marathon will end at if the current countdown were to run out.
+- `!totals` - Toggled the total amounts of event
