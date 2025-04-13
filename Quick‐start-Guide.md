@@ -77,7 +77,7 @@ By default, the widget will add (for example) `1.5` Minutes if somebody donates 
 
 This can be changed to only add full amounts by disabling the appropriate `Use fractions for XYZ` toggle. If disabled, the widget would add (for example) 1 Minute if somebody donated `150 bits`, and no time would be added for any amount below `Min. Cheer amount:`
 
-If you'd like to know how fractions exactly work within the widget, you can find it in this section of the [📃 Full widget settings guide: Fractions](../Full-widget-settings-guide#fractions)
+If you'd like to know how fractions exactly work within the widget, you can find it in this section of the [📃 Full widget settings guide: Fractions](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#fractions)
 <a name="how-to-add-goals"></a>
 # 2. How to add goals
 <a name="unique-anchor-name"></a>
@@ -173,4 +173,4 @@ By default, the `Custom` theme will resemble the `Default` one. But the differen
 
 Simply click on the colored circle next to the field you want to edit and a color picker should pop up.
 
-If you'd like to know what each field changes you can find it in this section of the [📃 Full widget settings guide: Theme](../Full-widget-settings-guide#theme)
+If you'd like to know what each field changes you can find it in this section of the [📃 Full widget settings guide: Theme](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#theme)
