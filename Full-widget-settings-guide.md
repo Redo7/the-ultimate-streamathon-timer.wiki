@@ -359,7 +359,7 @@ The amount of time to add per the `Min. Raid amount:` field
 > [!IMPORTANT]
 > Make sure you click the `Save Times` button to save the changes you made.
 > If you save just the overlay the changes WILL NOT be committed
-
+<a name="fractions"></a>
 ### Fractions
 
 When disabled, the widget will add `X` amount of time for each `Y` event amount
