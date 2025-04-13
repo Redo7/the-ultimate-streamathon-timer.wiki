@@ -2,6 +2,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 
 ### Contents:
 1. [Settings Setup](#settings-setup)
+  - To read the full settings overview, read the [📃 Full widget settings guide](../Full-widget-settings-guide)
 2. [How to add goals](#how-to-add-goals)
 3. [Default commands](#default-commands)
 4. [Minimal customization (Theming)](#minimal-customization)
@@ -163,3 +164,5 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 - `!additions` - Toggles the info chart containing time and point additions
 - `!endtime` - Toggles the time the marathon will end at if the current countdown were to run out.
 - `!totals` - Toggled the total amounts of event
+<a name="minimal-customization"></a>
+# 4. Minimal customization (Theming)
