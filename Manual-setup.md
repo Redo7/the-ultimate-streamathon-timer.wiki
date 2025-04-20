@@ -1,5 +1,7 @@
 # Download the widget
 
+If you're reading this, there is a good chance you have already done that!
+
 # Extract the contents
 
 If you haven’t already done that. Right click the .zip file you downloaded and select `Extract All`. When prompted select your destination and click `Extract`. If you use 7-Zip/WinRAR, Right click, hover over the dropdown with the programs name, and choose your preferred extraction method.
