@@ -40,7 +40,7 @@ If everything went right, you should now see some settings on the sidebar on the
 
 # Post installation: the sequel
 
-Each of the tabs in the sidebar contain settings you can customize the widget to your heart’s content! If you want to know what each one of these does, go to the [GitHub wiki](https://github.com/Redo7/PartnerPlus/wiki/Documentation), where everything is explained. Last thing you need to do is to Give the overlay a name in the top left, click the `SAVE` button in the top right, and click the link by clicking it’s icon on the left of the `PREVIEW` button.
+Each of the tabs in the sidebar contain settings you can customize the widget to your heart’s content! If you want to know what each one of these does, go to the [GitHub wiki](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki), where everything is explained. Last thing you need to do is to Give the overlay a name in the top left, click the `SAVE` button in the top right, and click the link by clicking it’s icon on the left of the `PREVIEW` button.
 
 <img width="575" alt="" src="https://github.com/user-attachments/assets/af18b0fc-6de6-4054-b266-7b11b31a5441" />
 
