@@ -4,6 +4,9 @@
 
 If you haven’t already done that. Right click the .zip file you downloaded and select `Extract All`. When prompted select your destination and click `Extract`. If you use 7-Zip/WinRAR, Right click, hover over the dropdown with the programs name, and choose your preferred extraction method.
 
+> [!NOTE]
+> Don’t extract the file named `widget.zip`! The `widget.io`extension relies on it to install the widget for you.
+
 <img width="575" alt="" src="https://github.com/user-attachments/assets/4d8af209-a2dd-4e1b-a7a1-eaf10866440c" />
 
 # Install the widget.io extension
