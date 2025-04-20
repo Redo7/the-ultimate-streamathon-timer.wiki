@@ -2,7 +2,7 @@
 
 # Extract the contents
 
-If you haven’t already done that. Right click the .zip file you downloaded and select `Extract All`. When prompted select your destination and click `Extract`. If you use 7-Zip/WinRAR, Right click, hover over the dropdown with the programs name, and choose your preferred extraction method. Don’t extract the file named `widget.zip`!
+If you haven’t already done that. Right click the .zip file you downloaded and select `Extract All`. When prompted select your destination and click `Extract`. If you use 7-Zip/WinRAR, Right click, hover over the dropdown with the programs name, and choose your preferred extraction method.
 
 <img width="575" alt="" src="https://github.com/user-attachments/assets/4d8af209-a2dd-4e1b-a7a1-eaf10866440c" />
 
