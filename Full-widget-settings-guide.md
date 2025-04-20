@@ -182,8 +182,8 @@ Any additions, edits, or deletion will refer to the `<amount>` value
 
 Usage (if left default):
 `<command> <subcommand> <amount> <options>`
-`!goal add 10 Chat choses my PFP for a week!`
-`!goal edit 10 Chat chooses my PFP for a week!`
+`!goal add 10 Chat choses my PFP for a week`
+`!goal edit 10 Chat chooses my PFP for a week`
 `!goal delete 10`
 
 `!goal add <number>` will edit a goal if it already exists, and `!goal edit <number>` will add a goal if it doesn't yet exist.
@@ -197,7 +197,7 @@ Subcommand to edit a goal when invoking the `!goal` command
 `Goal delete subcommand alias:`
 Subcommand to delete a goal when invoking the `!goal` command
 
-`Toggle info chart command alias:`
+`Toggle time/point info chart command alias:`
 Toggles the the display of the info chart containing time and goal additions
 
 The preference is saved. Meaning next time the widget is loaded it should automatically show up.
@@ -216,8 +216,6 @@ Toggles the display of the time when the marathon will end at the current point 
 The preference is saved. Meaning next time the widget is loaded it should automatically show up.
 
 # End time
-`Show end time`
-
 `End time label`
 End time title label
 
@@ -263,7 +261,8 @@ Output: `Sat April 12 2025 01:58:20 PM`
 
 # Goals
 
-These are the goals visible above the countdown
+These all the goals you want to have during your marathon
+Visible above the countdown, as well as the scrolling view (`!goals` `all`).
 
 `Goal amount: (points)`
 The amount of points of the goal
@@ -335,9 +334,7 @@ The amounts to add to the current goal counter when any of the listed events occ
 
 # Time additions
 
-The amount of minutes to add to the countdown when any of the listed events occur.
-
-The value in the field is minutes, but you can use fractions to add the time in seconds. E.g. `0.5` = `30 Seconds`
+The amount of seconds to add to the countdown when any of the listed events occur.
 
 `Follow:
 `Tier 1:`
@@ -364,11 +361,11 @@ The amount of time to add per the `Min. Raid amount:` field
 
 When disabled, the widget will add `X` amount of time for each `Y` event amount
 
-E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits. So, if someone donates 250 bits, 2 minutes will be added, and the 50 bits will be ignored.
+E.g. If `Cheer` is set to `60` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute for every 100 Bits. So, if someone donates 250 bits, 2 minutes will be added, and the 50 bits will be ignored.
 
 When enabled, there is no minimum amount that will add a time. Instead the widget will add a fraction of the time for the fraction of the `Min. XYZ amount` field.
 
-E.g. If `Cheer` is set to `1` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute and 30 Seconds for 150 Bits, 1 Minute for 100 Bits, 30 seconds for 50 Bits, 15 seconds for 25 bits, [...]
+E.g. If `Cheer` is set to `60` and `Min. Cheer amount:` is set to `100`. The widget will add 1 Minute and 30 Seconds for 150 Bits, 1 Minute for 100 Bits, 30 seconds for 50 Bits, 15 seconds for 25 bits, [...]
 
 `Use fractions for tips`
 
@@ -443,30 +440,27 @@ Variables:
 `Bits / Cheers text`
 `Raid text`
 
-`Show info chart every # min:`
+`Show additions chart every # min:`
 Should the `info chart` show up ever `#` minutes?
 
 Set it to 0 to not display the info every `#` minutes
 
 You can still show and hide it via commands
 
-`Hide info chart after # min:`
+`Hide additions chart after # min:`
 How long should the `info chart` stay visible after displaying?
 
 Requires `Show info chart every # min` field to be a non-zero value.
 
-`Delay initial info chart appearance by # min:`
+`Delay initial additions chart appearance by # min:`
 How long should the display of the `info chart` be delayed by after first loading the widget?
 
 The widget will wait `#` minutes before first displaying the `info chart`.
 # Total amounts
-`Show total amounts`
-
-
 `Totals X position: (%)`
 The X (horizontal) position of the `Total amounts` within the widget bounding box.
 
-Totals Y position: (%)`
+`Totals Y position: (%)`
 The Y (Vertical) position of the `Total amounts` within the widget bounding box.
 
 ### Labels
@@ -554,8 +548,8 @@ Variables:
 - `<amount>`
 `Gifted sub alert text (Direct)
 Variables:
-- `<sender>` - The person who sent the gifted sub
-- `<username>` - The recipient of the gifted sub
+- `<gifter>` - The person who sent the gifted sub
+- `<recipient>` - The recipient of the gifted sub
 `Gifted subs alert text (Bulk)
 Variables:
 - `<amount>`
@@ -666,6 +660,7 @@ Size of the info chart stroke
 `Time addition chart outline color`
 Color of the info chart stroke
 # Animations
+### Countdown
 `Animation:`
 Animation for the countdown text, `Time's up` text, and `Current goal amount`
 
@@ -683,6 +678,54 @@ The text changes it's color to `Blink color - Danger` every minute the countdown
 
 `Sleep (Zzz) animation when paused`
 Should a sleeping (Zzz) animation play when the widget is paused?
+
+### Totals
+
+The values inside of the (parentheses) is an example to help you figure out what values to use.
+
+- `Bounce (50)` - Pixels
+- `Fade (0.75)` - Percentage. 1.0 = 100%. Range: `0.0` - `1.0`
+- `Flash (1.25)` - Percentage. 1.0 = 100%. Range: `0.0` - `2.0`
+- `Scale (1.2)` - Percentage. 1.0 = 100%
+
+`Totals toggle animation:` `Bounce (50)` `Scale (1.2)`
+The animation when the widget is toggled via the `!totals` command
+
+`Totals bounce animation value:`
+This is the amount of pixels used for the animation when `Totals toggle animation:` is set to `Bounce`
+
+`Scale` is pre-set and can not be changed to make sure the animation works correctly.
+
+`Totals toggle animation duration: (ms)`
+How long should the animation for the toggling be?
+
+This is the animation duration for each visible box.
+
+`Totals toggle animation stagger: (ms)` How much delay should be between each box's individual animation?
+
+The animation starts from the left-most box.
+
+`Totals event animation:` `Bounce (50)` `Fade (0.75)` `Flash (1.25)` `Scale (1.2)`
+
+`Totals event animation value:`
+The value to use for the animation when an event happens.
+
+E.g. If the `Totals event animation:` is set to `Scale` and this fields value is set to 1.2, the boxes will enlarge by 20%, then go back to their original scale.
+
+`Totals event animation duration: (ms)`
+
+`Totals event animation stagger: (ms)` How much delay should be between each box's individual animation?
+
+The animation plays outwards on each visible box, starting from the one the event happened for.
+# Check for updates
+
+`Check for updates when the widget loads`
+Should the widget automatically check for updates whenever it loads?
+
+This setting may cause the notification to show up when changing scenes in OBS
+
+`Check for updates`
+On demand update check
 # Reset widget
 `Reset Widget`
 Resets the widgets to a "default" state. Allowing you to configure it from a near out of the box point. Fields will not be reset since this can only affect the inner workings of the widget, and not the StreamElements overlay directly.
