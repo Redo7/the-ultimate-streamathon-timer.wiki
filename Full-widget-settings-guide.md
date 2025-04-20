@@ -600,7 +600,7 @@ The fields are pretty self-explanatory
 `Theme:` `Default` `Coffee` `Eden` `Sakura` `Custom`
 
 > [!NOTE]
-> In order to see the changes take effect the `Theme` field needs to be set to `Custom`
+> In order to see the changes made to the fields below take effect the `Theme` field needs to be set to `Custom`
 
 `Background`
 Background for the main widget body, and the subtitle pill
