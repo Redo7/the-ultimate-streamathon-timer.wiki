@@ -49,9 +49,7 @@ The amounts of points to add to the current goal counter when any of the listed 
 
 # Time additions
 
-The amount of minutes to add to the countdown when any of the listed events occur.
-
-The value in the field is minutes, but you can use fractions to add the time in seconds. E.g. `0.5` = `30 Seconds`
+The amount of seconds to add to the countdown when any of the listed events occur.
 
 - `Follow:
 - `Tier 1:`
