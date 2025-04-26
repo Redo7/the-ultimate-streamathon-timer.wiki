@@ -51,7 +51,7 @@ The amounts of points to add to the current goal counter when any of the listed 
 
 The amount of seconds to add to the countdown when any of the listed events occur.
 
-- `Follow:
+- `Follow:`
 - `Tier 1:`
 - `Tier 2:`
 - `Tier 3:`
