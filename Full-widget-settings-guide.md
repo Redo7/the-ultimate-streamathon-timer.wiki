@@ -264,6 +264,9 @@ Output: `Sat April 12 2025 01:58:20 PM`
 These all the goals you want to have during your marathon
 Visible above the countdown, as well as the scrolling view (`!goals` `all`).
 
+> [!IMPORTANT]
+> It is recommended to add the widgets using the `!goal` `add` command for best results. If you have OBS open (with the widget added to the scene), you may experience issues if you're going to add the goals through the StreamElements overlay.
+
 `Goal amount: (points)`
 The amount of points of the goal
 
@@ -313,9 +316,9 @@ How long should the display of the `goals` be delayed by after first loading the
 
 The widget will wait `#` minutes before first displaying the `goals`.
 
-# Goal additions
+# Point additions
 
-The amounts to add to the current goal counter when any of the listed events occur.
+The amounts of points to add to the current goal counter when any of the listed events occur.
 
 `Follow:`
 `Tier 1:`
@@ -357,7 +360,7 @@ The amount of time to add per the `Min. Raid amount:` field
 > Make sure you click the `Save Times` button to save the changes you made.
 > If you save just the overlay the changes WILL NOT be committed
 
-### Fractions
+# Fractions
 
 When disabled, the widget will add `X` amount of time for each `Y` event amount
 
@@ -372,6 +375,8 @@ E.g. If `Cheer` is set to `60` and `Min. Cheer amount:` is set to `100`. The wid
 `Use fractions for cheers`
 
 `Use fractions for raids`
+
+# Min. Amounts
 
 `Min. Tip amount:`
 
@@ -623,6 +628,15 @@ The color used for alert icon background
 `Alert text`
 The color used for alert text
 
+`Goal fade color`
+The color used for the 2nd and 3rd goal above the countdown.
+
+`2nd goal fade amount`
+How opaque should the fade color be for the 2nd goal?
+
+`3rd goal fade amount`
+How opaque should the fade color be for the 3rd goal?
+
 `Blink color - Warning`
 Color for the blinking animation when the timer is below 1 Hour.
 
@@ -636,11 +650,8 @@ Color for the blinking animation when the timer is below 1 Hour, and the time me
 `Title outline size: (px)`
 Size of the title text stroke
 
-`Subtitle outline size: (px)`
-Size of the subtitle text stroke
-
-`Subtitle outline color`
-Color of the subtitle text stroke
+`Current goal amount outline size: (px)`
+Size of the current goal amount text stroke
 
 `Countdown outline size: (px)`
 Size of the countdown text stroke
