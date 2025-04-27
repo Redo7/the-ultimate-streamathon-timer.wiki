@@ -28,7 +28,8 @@ Commands are specific messages sent in your Twitch chat.
 > Do not put any important commands in the `Viewer commands` field! I am not responsible for any havoc this may cause.
 
 `Moderator commands:` - Which commands should be made available for moderators to use?
-# Goal additions
+
+# Point additions
 
 The amounts of points to add to the current goal counter when any of the listed events occur.
 
@@ -79,19 +80,12 @@ If you'd like to know how fractions exactly work within the widget, you can find
 <a name="how-to-add-goals"></a>
 # 2. How to add goals
 <a name="unique-anchor-name"></a>
-You can add as many goals as you want. And there are two ways to do it.
+You can add as many goals as you want, but there can only be one goal per amount (e.g. you can't have two goals with 20 points as the amount). And there are two ways to do it.
 
-### 1. Through fields (widget settings)
-1. Select the widget in the overlay
-2. In the sidebar on the left select "Settings"
-3. Find the `Goals` group
-4. In the `Goal amount: (points)` field put the amount of points you want the goal to have.
-5. In the `Goal text:` field add the description of the goal
-6. Click the `Add / Update Goal` to add it.
-	- If you want to edit a goal you've already added, simply put it's goal number in the `Goal amount: (points)` field. Input the new description in the `Goal text:` field. And click `Add / Update Goal` again.
-	- Deleting a goal is very similar. You just put it's goal number in the `Goal amount: (points)` field, and hit `Delete Goal`
+> [!IMPORTANT]
+> It is recommended to add the widgets using the `!goal` `add` command for best results. If you have OBS open (with the widget added to the scene), you may experience issues if you're going to add the goals through the StreamElements overlay.
 
-### 2. Via Chat Commands
+### 1. Via Chat Commands
 1. Go to your Twitch chat.
 	- If you're a moderator who is setting the widget up for the streamer, you need to go to the streamer's chat, and make sure you have access to the relevant commands via the `Moderator commands:` field in the `Commands` group.
 2. Send the `!goal` `add` `<goal amount>` `<description>` command
@@ -102,6 +96,21 @@ You can add as many goals as you want. And there are two ways to do it.
 		- **If you removed the default ones then the command will not work!**
 	- If you want to edit a goal you've already added, simply use the `!goal` `edit` `<goal amount>` `<description>`  command.
 	- Deleting a goal is very similar. You just send the `!goal` `delete` `<goal amount>` command.
+
+Repeat step `2` until you add all your goals.
+
+### 2. Through fields (widget settings)
+1. Select the widget in the overlay
+2. In the sidebar on the left select "Settings"
+3. Find the `Goals` group
+4. In the `Goal amount: (points)` field put the amount of points you want the goal to have.
+5. In the `Goal text:` field add the description of the goal
+6. `THIS STEP IS REQUIRED IF YOU HAVE OBS OPEN!` - Click the `Save` button in the top right of the website
+7. Click the `Add / Update Goal` to add it.
+	- If you want to edit a goal you've already added, simply put it's goal number in the `Goal amount: (points)` field. Input the new description in the `Goal text:` field. And click `Add / Update Goal` again.
+	- Deleting a goal is very similar. You just put it's goal number in the `Goal amount: (points)` field, and hit `Delete Goal`
+
+Repeat steps `4` - `7` until you add all your goals.
 
 When adding or deleting a goal, there are 2 things to remember:
 1. If a goal with the `<goal amount>` doesn't exist, it will be created instead.
