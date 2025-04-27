@@ -321,12 +321,19 @@ The widget will wait `#` minutes before first displaying the `goals`.
 The amounts of points to add to the current goal counter when any of the listed events occur.
 
 `Follow:`
+
 `Tier 1:`
+
 `Tier 2:`
+
 `Tier 3:`
+
 `Prime:`
+
 `Tip: (points per min. tip amount)`
+
 `Cheer: (points per min. cheer amount)`
+
 `Raid: (points per min. raid amount)`
 
 `Save Points`
@@ -340,9 +347,13 @@ The amounts of points to add to the current goal counter when any of the listed 
 The amount of seconds to add to the countdown when any of the listed events occur.
 
 `Follow:
+
 `Tier 1:`
+
 `Tier 2:`
+
 `Tier 3:`
+
 `Prime:`
 
 `Tip: (seconds per min. tip amount)`
@@ -440,12 +451,19 @@ Variables:
 - `<points>` - The amount of points the event adds
 
 `Follow text`
+
 `Tier 1 text`
+
 `Tier 2 text`
+
 `Tier 3 text`
+
 `Prime text`
+
 `Tip text`
+
 `Bits / Cheers text`
+
 `Raid text`
 
 `Show additions chart every # min:`
@@ -476,11 +494,16 @@ The Y (Vertical) position of the `Total amounts` within the widget bounding box.
 Each label has access to the `<amount>` variable.
 
 `Follow text`
+
 `Sub text`
+
 `Tip text`
+
 Variables:
 - `<currency>` -The currency of your StreamElements account. The type it displays is controlled by `User currency display` field
+
 `Bits / Cheers text`
+
 `Raid text`
 
 `Show totals every # min:`
@@ -535,14 +558,21 @@ Each of the toggles below toggles the appearance of an alert when it's event hap
 This does not prevent the event from adding time/points.
 
 `Show follows`
+
 `Show subs`
+
 `Show resubs`
+
 `Show gifted subs (Direct)`
 This event happens when someone gifts a sub to a specific viewer
+
 `Show gifted subs (Bulk)`
 This event happens when someone gifts sub(s) to random people in the chat
+
 `Show tips`
+
 `Show cheers (Bits)`
+
 `Show raids`
 
 ### Labels
@@ -550,26 +580,33 @@ This event happens when someone gifts sub(s) to random people in the chat
 Each label has access to the `<username>` variable.
 
 `Follow text`
+
 `Sub alert text`
+
 `Resub alert text`
-Variables:
+- Variables:
 - `<amount>`
+
 `Gifted sub alert text (Direct)
-Variables:
+- Variables:
 - `<gifter>` - The person who sent the gifted sub
 - `<recipient>` - The recipient of the gifted sub
+
 `Gifted subs alert text (Bulk)
-Variables:
+- Variables:
 - `<amount>`
+
 `Tip alert text`
-Variables:
+- Variables:
 - `<amount>`
 - `<currency>` -The currency of your StreamElements account. The type it displays is controlled by `User currency display` field
+
 `Bits / Cheers alert text`
-Variables:
+- Variables:
 - `<amount>`
+
 `Raid alert text`
-Variables:
+- Variables:
 - `<amount>`
 
 # Sound
