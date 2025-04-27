@@ -198,7 +198,7 @@ Subcommand to edit a goal when invoking the `!goal` command
 Subcommand to delete a goal when invoking the `!goal` command
 
 `Toggle time/point info chart command alias:`
-Toggles the the display of the info chart containing time and goal additions
+Toggles the the display of the info chart containing time and point additions
 
 The preference is saved. Meaning next time the widget is loaded it should automatically show up.
 
@@ -325,9 +325,9 @@ The amounts of points to add to the current goal counter when any of the listed 
 `Tier 2:`
 `Tier 3:`
 `Prime:`
-`Tip:`
-`Cheer:`
-`Raid:`
+`Tip: (points per min. tip amount)`
+`Cheer: (points per min. cheer amount)`
+`Raid: (points per min. raid amount)`
 
 `Save Points`
 
@@ -345,13 +345,13 @@ The amount of seconds to add to the countdown when any of the listed events occu
 `Tier 3:`
 `Prime:`
 
-`Tip: (min amount field)`
+`Tip: (seconds per min. tip amount)`
 The amount of time to add per the `Min. Tip amount:` field
 
-`Cheer: (min amount field)`
+`Cheer: (seconds per min. cheer amount)`
 The amount of time to add per the `Min. Cheer amount:` field
 
-`Raid: (min amount field)`
+`Raid: (seconds per min. raid amount)`
 The amount of time to add per the `Min. Raid amount:` field
 
 `Save Times`
@@ -377,6 +377,9 @@ E.g. If `Cheer` is set to `60` and `Min. Cheer amount:` is set to `100`. The wid
 `Use fractions for raids`
 
 # Min. Amounts
+Minimum amount that makes the event count towards time and point additions.
+
+When fractions are disabled, this is also the amount used for rounding down the time and point additions. `e.g. Min. Cheer amount is 200`, somebody cheers `1250`, the widget will only count it as `1200` was cheered, because it rounds down to the amount set in `Min. Cheer amount`. Which in this example is `200`
 
 `Min. Tip amount:`
 
