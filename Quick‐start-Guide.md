@@ -21,7 +21,10 @@ Here is a quick list of the fields you need to change in order to get the widget
   - Total amounts show / hide
   - Total amounts incoming event
   - Adjustable timings
+  - Final countdown
+  - Pause indicator (Zzz)
 - Adjustable start time
+- Pause indicator
 - Add your own title and subtitle
 - End time (the time the marathon will end on with the current time from the countdown)
   - Adjustable format and locale
@@ -40,6 +43,7 @@ Here is a quick list of the fields you need to change in order to get the widget
   - Subs (Tier 1, Tier 2, Tier 3, Prime)
   - Tips
   - Cheers
+  - SoundAlerts trigger the cheer event
   - Raids
 - Events only count towards time / points additions after the countdown is initially started using the `!start` command
 - Points based goals
