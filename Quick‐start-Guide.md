@@ -1,12 +1,14 @@
 Here is a quick list of the fields you need to change in order to get the widget running ASAP
 
 ### Contents:
-1. Features(#features)
-2. [Settings](#settings-setup)
+1. [Features](#features)
+2. [Setup](#setup)
+3. [Post setup tips](#tips)
+4. [Settings](#settings-setup)
     - To read the full settings overview, read the [📃 Full widget settings guide](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide)
-3. [How to add goals](#how-to-add-goals)
-4. [Default commands](#default-commands)
-5. [Minimal customization (Theming)](#minimal-customization)
+5. [How to add goals](#how-to-add-goals)
+6. [Default commands](#default-commands)
+7. [Minimal customization (Theming)](#minimal-customization)
 
 <a name="features"></a>
 # 1. Features
@@ -39,6 +41,7 @@ Here is a quick list of the fields you need to change in order to get the widget
   - Tips
   - Cheers
   - Raids
+- Events only count towards time / points additions after the countdown is initially started using the `!start` command
 - Points based goals
   - Adjust the exact amount each event adds to fit your needs
 - Adjustable time additions
@@ -64,9 +67,20 @@ Here is a quick list of the fields you need to change in order to get the widget
 - Show / Hide total amounts
 - Show / Hide end time
 
+<a name="setup"></a>
+# 2. Setup
+There are two ways to install the widget. The easy one uses an extension which installs the widget for you with just one click.
+- [😎 Easy Setup](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Easy-setup) (`Chrome` / `Edge` / `Opera` only. Or any other chromium based browser)
+- [😪 Manual Setup](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Manual-setup)
+
+<a name="tips"></a>
+# 3. Post setup tips:
+- Events only count towards time / points additions after the countdown is initially started using the `!start` command
+- Make sure you resize the widget bounding box to be quite big in the StreamElements overlay in order to prevent clipping.
+- It's best to add the goals via chat commands. You can still choose to do it through StreamElements, just make sure you have only 1 tab with the widget open + your OBS is closed (if you have added the widget to a scene)
 
 <a name="settings-setup"></a>
-# 2. Settings
+# 4. Settings
 # Setup
 `Start time: (min)` - The time the countdown starts
 
@@ -135,8 +149,9 @@ By default, the widget will add (for example) `1.5` Minutes if somebody donates 
 This can be changed to only add full amounts by disabling the appropriate `Use fractions for XYZ` toggle. If disabled, the widget would add (for example) 1 Minute if somebody donated `150 bits`, and no time would be added for any amount below `Min. Cheer amount:`
 
 If you'd like to know how fractions exactly work within the widget, you can find it in this section of the [📃 Full widget settings guide: Fractions](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#fractions)
+
 <a name="how-to-add-goals"></a>
-# 3. How to add goals
+# 5. How to add goals
 <a name="unique-anchor-name"></a>
 You can add as many goals as you want, but there can only be one goal per amount (e.g. you can't have two goals with 20 points as the amount). And there are two ways to do it.
 
@@ -181,7 +196,7 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 > This will only show goals that weren't fulfilled. In case you're adding goals mid-marathon and are wondering why the earlier goals aren't shown.
 
 <a name="default-commands"></a>
-# 4. Default commands list:
+# 6. Default commands list:
 - `!start` - Starts the countdown
 - `!pause` - Pauses the countdown. Time / point additions still work.
 	- Subcommands:
@@ -221,7 +236,7 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 - `!endtime` - Toggles the time the marathon will end at if the current countdown were to run out.
 - `!totals` - Toggled the total amounts of event
 <a name="minimal-customization"></a>
-# 5. Minimal customization
+# 7. Minimal customization
 The widget comes with a few pre-set themes, as well as a custom theme editor.
 
 To change the theme:
