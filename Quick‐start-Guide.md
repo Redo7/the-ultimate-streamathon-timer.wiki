@@ -1,14 +1,72 @@
 Here is a quick list of the fields you need to change in order to get the widget running ASAP
 
 ### Contents:
-1. [Settings](#settings-setup)
+1. Features(#features)
+2. [Settings](#settings-setup)
     - To read the full settings overview, read the [📃 Full widget settings guide](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide)
-2. [How to add goals](#how-to-add-goals)
-3. [Default commands](#default-commands)
-4. [Minimal customization (Theming)](#minimal-customization)
+3. [How to add goals](#how-to-add-goals)
+4. [Default commands](#default-commands)
+5. [Minimal customization (Theming)](#minimal-customization)
+
+<a name="features"></a>
+# 1. Features
+###### General
+- Very customizable!
+  - You can change pretty much everything. From fonts, text sizes, themes, to the labels themselves.
+- Custom theme creator
+- Animations
+  - Countdown (A lot of presets)
+  - Total amounts show / hide
+  - Total amounts incoming event
+  - Adjustable timings
+- Adjustable start time
+- Add your own title and subtitle
+- End time (the time the marathon will end on with the current time from the countdown)
+  - Adjustable format and locale
+- Expand / Collapse next 3 goals every `#` minutes
+- Show / Hide time and point addition chart every `#` minutes
+- Show / Hide total amounts every `#` minutes
+- Togglable alerts
+  - Adjustable text
+  - Adjustable sound effect for each event
+- Check for updates function
+- Reset widget with one click to bring it to an almost brand new state
+
+###### Events
+- Supports:
+  - Follows
+  - Subs (Tier 1, Tier 2, Tier 3, Prime)
+  - Tips
+  - Cheers
+  - Raids
+- Points based goals
+  - Adjust the exact amount each event adds to fit your needs
+- Adjustable time additions
+  - Adjust how many seconds each event adds to fit your need
+- Supports fractions for time additions
+- Adjustable min. amounts for tips, cheers, and raids
+
+###### Supports commands!
+  - Create your own command aliases (e.g. `!start` and `!play` to start the timer)
+    - You can have as many as you want
+  - You can rename the default commands to something that fits you more
+  - You can give viewers and moderators access to specific commands and all their aliases
+- Pause
+  - Timer
+  - Event additions
+  - Timer and Event additions
+- Add / Subtract time from the countdown
+- Set / Add / Subtract points from the current amount
+- Expand / Collapse next 3 goals
+- Show all remaining goals
+- Add / Edit / Delete a goal
+- Show / Hide time and point addition chart
+- Show / Hide total amounts
+- Show / Hide end time
+
 
 <a name="settings-setup"></a>
-# 1. Settings
+# 2. Settings
 # Setup
 `Start time: (min)` - The time the countdown starts
 
@@ -78,7 +136,7 @@ This can be changed to only add full amounts by disabling the appropriate `Use f
 
 If you'd like to know how fractions exactly work within the widget, you can find it in this section of the [📃 Full widget settings guide: Fractions](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide#fractions)
 <a name="how-to-add-goals"></a>
-# 2. How to add goals
+# 3. How to add goals
 <a name="unique-anchor-name"></a>
 You can add as many goals as you want, but there can only be one goal per amount (e.g. you can't have two goals with 20 points as the amount). And there are two ways to do it.
 
@@ -121,8 +179,9 @@ This goes for both the widget settings and command methods.
 To view all the goals you have added simply send the `!goals` `all` command in the chat.
 > [!NOTE]
 > This will only show goals that weren't fulfilled. In case you're adding goals mid-marathon and are wondering why the earlier goals aren't shown.
+
 <a name="default-commands"></a>
-# 3. Default commands list:
+# 4. Default commands list:
 - `!start` - Starts the timer
 - `!pause` - Pauses the timer. Time / point additions still work.
 	- Subcommands:
@@ -162,7 +221,7 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 - `!endtime` - Toggles the time the marathon will end at if the current countdown were to run out.
 - `!totals` - Toggled the total amounts of event
 <a name="minimal-customization"></a>
-# 4. Minimal customization
+# 5. Minimal customization
 The widget comes with a few pre-set themes, as well as a custom theme editor.
 
 To change the theme:
