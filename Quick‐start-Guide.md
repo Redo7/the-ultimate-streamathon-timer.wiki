@@ -47,14 +47,14 @@ Here is a quick list of the fields you need to change in order to get the widget
 - Adjustable min. amounts for tips, cheers, and raids
 
 ###### Supports commands!
-  - Create your own command aliases (e.g. `!start` and `!play` to start the timer)
+  - Create your own command aliases (e.g. `!start` and `!play` to start the countdown)
     - You can have as many as you want
   - You can rename the default commands to something that fits you more
   - You can give viewers and moderators access to specific commands and all their aliases
 - Pause
-  - Timer
+  - Countdown
   - Event additions
-  - Timer and Event additions
+  - Countdown and Event additions
 - Add / Subtract time from the countdown
 - Set / Add / Subtract points from the current amount
 - Expand / Collapse next 3 goals
@@ -182,11 +182,11 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 
 <a name="default-commands"></a>
 # 4. Default commands list:
-- `!start` - Starts the timer
-- `!pause` - Pauses the timer. Time / point additions still work.
+- `!start` - Starts the countdown
+- `!pause` - Pauses the countdown. Time / point additions still work.
 	- Subcommands:
-		- `!pause` `additions` - Pauses time / point additions. The timer is still running.
-		- `!pause` `all` - Pauses time / point additions and the timer.
+		- `!pause` `additions` - Pauses time / point additions. The countdown is still running.
+		- `!pause` `all` - Pauses time / point additions and the countdown.
 - `!time`
 	- Subcommands:
 		- `!time` `add` `<options>`
