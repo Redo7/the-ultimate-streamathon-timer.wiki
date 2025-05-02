@@ -135,10 +135,10 @@ E.g. `!additions, !timeadditions, !pointadditions, !goaladditions` will result i
 > [!DANGER]
 > None of the aliases are hard coded. If you delete them from their field, the command will not work!
 
-`Start command alias:`
+`Start widget command alias:`
 Start countdown
 
-`Pause command alias:`
+`Pause widget command alias:`
 Pause countdown. Any time or point adding events will still work.
 
 `Pause additions subcommand alias:`
@@ -147,7 +147,7 @@ Pause just the time or point adding events
 `Pause all subcommand alias:`
 Pause time AND time or point adding events
 
-`Time command alias:`
+`Time adjustment command alias:`
 By default, this command allows you to add or subtract time from the countdown by invoking it with it's `subcommands` and `options`.
 
 E.g. `!time add 1h30m` will add 1 hour and 30 minutes to the countdown.
@@ -161,12 +161,23 @@ The options are as follows:
 - `sec` - Seconds
 - `s` - Seconds
 
-`Time add subcommand alias:`
+`Add time subcommand alias:`
 Subcommand to add time when invoking the `!time` command
 By default: `add` and `+`
 
-`Time subtract subcommand alias:`
+`Subtract time subcommand alias:`
 Subcommand to subtract time when invoking the `!time` command
+By default: `sub` and `-`
+
+`Set current amount command alias:`
+Set the current amount of points to a specified amount
+
+`Add to current amount subcommand alias:`
+Subcommand to add an amount to the current amount of points.
+By default: `add` and `+`
+
+`Subtract from current amount subcommand alias:`
+Subcommand to subtract an amount from the current amount of points.
 By default: `sub` and `-`
 
 `Expand / collapse goals command alias:`
