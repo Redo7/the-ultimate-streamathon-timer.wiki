@@ -2,7 +2,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 
 ### Contents:
 1. [Features](#features)
-2. [Setup](#setup)
+2. [Setup](#main-setup)
 3. [Post setup tips](#tips)
 4. [Settings](#settings-setup)
     - To read the full settings overview, read the [📃 Full widget settings guide](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Full-widget-settings-guide)
@@ -71,7 +71,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 - Show / Hide total amounts
 - Show / Hide end time
 
-<a name="setup"></a>
+<a name="main-setup"></a>
 # 2. Setup
 There are two ways to install the widget. The easy one uses an extension which installs the widget for you with just one click.
 - [😎 Easy Setup](https://github.com/Redo7/the-ultimate-streamathon-timer/wiki/Easy-setup) (`Chrome` / `Edge` / `Opera` only. Or any other chromium based browser)
