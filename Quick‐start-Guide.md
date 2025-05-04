@@ -208,10 +208,10 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 		- `!pause` `all` - Pauses time / point additions and the countdown.
 - `!time`
 	- Subcommands:
-		- `!time` `add` `<options>`
-		- `!time` `+` `<options>`
-		- `!time` `sub` `<options>`
-		- `!time` `-` `<options>`
+		- `!time` `add` `<options>` - Adds the specified amount of time to the countdown 
+		- `!time` `+` `<options>` - Same as above
+		- `!time` `sub` `<options>` - Subtracts the specified amount of time from the countdown 
+		- `!time` `-` `<options>` - Same as above
 	- Options:
 		- `d` - Days
 		- `hr` - Hours
@@ -222,7 +222,13 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 		- `s` - Seconds
 	- Example usage:
 		- `!time` `<subcommand>` `<options>`
-		- `!time` `add` `1h30m`
+		- `!time` `add` `1h30m` - Will add `1 Hour` and `30 Minutes` to the countdown
+- `!current` `<number>` - Sets the current points amount to the specified number
+	- Subcommands:
+		- `!current` `add` `<number>` - Adds the specified amount of points to the current amount 
+		- `!current` `+` `<number>` - Same as above
+		- `!current` `sub` `<number>` - Subtracts the specified amount of points from the current amount
+		- `!current` `-` `<number>` - Same as above
 - `!goals` - Expands / collapses the goals above the countdown.
 	- Subcommands:
 		- `!goals` `all` - Shows all remaining goals in it's own scrollable window
