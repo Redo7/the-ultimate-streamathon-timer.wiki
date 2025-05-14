@@ -43,7 +43,7 @@ Here is a quick list of the fields you need to change in order to get the widget
   - Subs (Tier 1, Tier 2, Tier 3, Prime)
   - Tips
   - Cheers
-  - SoundAlerts trigger the cheer event
+    - SoundAlerts trigger the cheer event
   - Raids
 - Events only count towards time / points additions after the countdown is initially started using the `!start` command
 - Points based goals
