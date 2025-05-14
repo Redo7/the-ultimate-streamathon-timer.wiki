@@ -49,7 +49,7 @@ Here is a quick list of the fields you need to change in order to get the widget
 - Points based goals
   - Adjust the exact amount each event adds to fit your needs
 - Adjustable time additions
-  - Adjust how many seconds each event adds to fit your need
+  - Adjust how many seconds each event adds to fit your needs
 - Supports fractions for time additions
 - Adjustable min. amounts for tips, cheers, and raids
 
