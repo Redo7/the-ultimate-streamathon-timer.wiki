@@ -201,6 +201,8 @@ To view all the goals you have added simply send the `!goals` `all` command in t
 
 <a name="default-commands"></a>
 # 6. Default commands list:
+> [!WARNING]
+> If you remove the default commands from their fields, they will no longer function!
 - `!start` - Starts the countdown
 - `!pause` - Pauses the countdown. Time / point additions still work.
 	- Subcommands:
