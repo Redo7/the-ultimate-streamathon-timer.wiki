@@ -31,6 +31,8 @@ Click the `+` button in the bottom left corner of the overlay editor. Then selec
 When the editor opens you should see it has a few tabs up top, and a text area below them. You need to match the contents of the files you extracted with the tab names. Ex: open `html.txt` with a text editor of your choice, `ctrl + A` to select all, `ctrl + C` to copy, now inside of
 StreamElements click anywhere in the text area, `ctrl + A` to select all, `ctrl + V` to paste. Do this for all the remaining files, then click `DONE`.
 
+Do not setup more than one copy of this widget per overlay!
+
 <img width="575" alt="" src="https://github.com/user-attachments/assets/7380d70f-e396-40aa-9a1e-e6557d4baa87" />
 
 # Post installation
@@ -47,6 +49,6 @@ Each of the tabs in the sidebar contain settings you can customize the widget to
 
 # Adding the widget to OBS
 
-Click the `+` button in the bottom left of the `Sources` panel, then select browser. Give it a name of your choice, then click `OK`. Paste the link you copied into the `URL` field, and set the width and height to match what you made your StreamElements overlay, then click `OK`. That’s it! Enjoy!
+Click the `+` button in the bottom left of the `Sources` panel, then select browser. Give it a name of your choice, then click `OK`. Paste the link you copied into the `URL` field, and set the width and height to match what you made your StreamElements overlay, make sure “Shutdown source when not visible” is CHECKED! Then click `OK`. That’s it! Enjoy!
 
-<img width="575" alt="" src="https://github.com/user-attachments/assets/7003b405-bb52-485e-84fd-3a4f33091414" />
+<img width="575" alt="" src="https://github.com/user-attachments/assets/0bbdeeae-8215-4f00-b802-79aa20a9e727" />
