@@ -33,7 +33,9 @@ Click the `NEW OVERLAY` button in the top right. When prompted select your desir
 
 # The widget.io button
 
-If installed correctly, you should now see a brand new red button on the lower left side of the screen. When you click on it, a pop-up should appear with a few things inside of it. Click the upload button and select the `widget.zip` which got extracted from the zip file you downloaded. Click the `CREATE WIDGET` button. Do not setup more than one copy of this widget per overlay!
+If installed correctly, you should now see a brand new red button on the lower left side of the screen. When you click on it, a pop-up should appear with a few things inside of it. Click the upload button and select the `widget.zip` which got extracted from the zip file you downloaded. Click the `CREATE WIDGET` button.
+
+Do not setup more than one copy of this widget per overlay!
 
 <img width="575" alt="" src="https://github.com/user-attachments/assets/10cc4d31-da9f-4b1a-99ea-3ffaa6cfdd2f" />
 
