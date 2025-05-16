@@ -33,7 +33,7 @@ Click the `NEW OVERLAY` button in the top right. When prompted select your desir
 
 # The widget.io button
 
-If installed correctly, you should now see a brand new red button on the lower left side of the screen. When you click on it, a pop-up should appear with a few things inside of it. Click the upload button and select the `widget.zip` which got extracted from the zip file you downloaded. Click the `CREATE WIDGET` button.
+If installed correctly, you should now see a brand new red button on the lower left side of the screen. When you click on it, a pop-up should appear with a few things inside of it. Click the upload button and select the `widget.zip` which got extracted from the zip file you downloaded. Click the `CREATE WIDGET` button. Do not setup more than one copy of this widget per overlay!
 
 <img width="575" alt="" src="https://github.com/user-attachments/assets/10cc4d31-da9f-4b1a-99ea-3ffaa6cfdd2f" />
 
@@ -52,7 +52,6 @@ Each of the tabs in the sidebar contain settings you can customize the widget to
 # Adding the widget to OBS
 
 Click the `+` button in the bottom left of the `Sources` panel, then select browser. Give it a name of your choice, then click `OK`. Paste the link you copied into the `URL` field, and set the width and height to match what you made your StreamElements overlay, make sure “Shutdown source when not visible” is CHECKED!
-Do not setup more than one copy of this widget per overlay!
 
 If you did everything as instructed, click `OK`. That’s it! Enjoy!
 
