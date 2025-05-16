@@ -51,6 +51,9 @@ Each of the tabs in the sidebar contain settings you can customize the widget to
 
 # Adding the widget to OBS
 
-Click the `+` button in the bottom left of the `Sources` panel, then select browser. Give it a name of your choice, then click `OK`. Paste the link you copied into the `URL` field, and set the width and height to match what you made your StreamElements overlay, then click `OK`. That’s it! Enjoy!
+Click the `+` button in the bottom left of the `Sources` panel, then select browser. Give it a name of your choice, then click `OK`. Paste the link you copied into the `URL` field, and set the width and height to match what you made your StreamElements overlay, make sure “Shutdown source when not visible” is CHECKED!
+Do not setup more than one copy of this widget per overlay!
 
-<img width="575" alt="" src="https://github.com/user-attachments/assets/7003b405-bb52-485e-84fd-3a4f33091414" />
+If you did everything as instructed, click `OK`. That’s it! Enjoy!
+
+<img width="575" alt="" src="https://github.com/user-attachments/assets/0bbdeeae-8215-4f00-b802-79aa20a9e727" />
