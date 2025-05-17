@@ -100,7 +100,7 @@ Enabling this setting and changing `Monospace width` should prevent that from ha
 `Monospace width: (px)`
 What width should the digits be?
 
-Requires `Force monospace font behavior` to be enabled.
+- Requires `Force monospace font behavior` to be enabled.
 
 `Time's up text:`
 The text to display when the countdown reaches 0
@@ -132,7 +132,7 @@ Which commands should be made available for moderators to use?
 Aliases should be separated with a comma within their fields. Any spaces will be ignored.
 E.g. `!additions, !timeadditions, !pointadditions, !goaladditions` will result in 4 commands bringing up the same function.
 
-> [!DANGER]
+> [!CAUTION]
 > None of the aliases are hard coded. If you delete them from their field, the command will not work!
 
 `Start widget command alias:`
@@ -230,14 +230,14 @@ The preference is saved. Meaning next time the widget is loaded it should automa
 `End time label`
 End time title label
 
-`End time title font weight:`
-How thick should the `end time` label font be?
-
 `End time font size:`
 The font size of the `end time` text
 
 `End time font weight:`
 How thick should the `end time` font be?
+
+`End time title font weight:`
+How thick should the `end time` label font be?
 
 `End time locale:`
 Which language should some of the variables be displayed in?
@@ -296,14 +296,8 @@ The font size of the `current goal amount` text
 `Current goal amount font weight:`
 How thick should the `current goal amount` font be?
 
-`Goal amount font size:`
-The font size of the individual `goal amount` text
-
 `Goal amount font weight:`
 How thick should the individual `goal amount` font be?
-
-`Goal text font size:`
-The font size of the individual `goal text description` text
 
 `Goal text font weight:`
 How thick should the individual `goal text description` font be?
@@ -667,26 +661,23 @@ Background for the goals above the countdown, info chart title, and the event la
 `Dark background (end time)`
 Background for the end time, and info chart
 
+`Text`
+The text color (end time, info chart, goals)
+
 `Accent`
 The color used for the timer, `Time's up!` text, `alert text` background, `alert tier` text, `current amount` text, individual `goal amount`, `checkmark` (goal completion animation), `pause indicator` text, `title`, `subtitle`, `sleep animation` (Zzz), and icons for the `total amounts`
 
-`Text`
-The text color for
+`Goal 2 fade amount: (%)`
+How opaque should the fade color be for the 2nd goal?
+
+`Goal 3 fade amount: (%)`
+How opaque should the fade color be for the 3rd goal?
 
 `Alert background`
 The color used for alert icon background
 
 `Alert text`
 The color used for alert text
-
-`Goal fade color`
-The color used for the 2nd and 3rd goal above the countdown.
-
-`2nd goal fade amount`
-How opaque should the fade color be for the 2nd goal?
-
-`3rd goal fade amount`
-How opaque should the fade color be for the 3rd goal?
 
 `Blink color - Warning`
 Color for the blinking animation when the timer is below 1 Hour.
@@ -709,6 +700,9 @@ Size of the countdown text stroke
 
 `Countdown outline color`
 Color of the countdown text stroke
+
+`Current points outline size: (px)`
+Size of the number which shows how many points you have currently
 
 `Widget outline size: (px)`
 Size of the main widget body stroke
