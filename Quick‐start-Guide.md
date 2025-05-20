@@ -63,6 +63,7 @@ Here is a quick list of the fields you need to change in order to get the widget
   - Event additions
   - Countdown and Event additions
 - Add / Subtract time from the countdown
+- Reset time to the amount set in the `Start Time:` field
 - Set / Add / Subtract points from the current amount
 - Expand / Collapse next 3 goals
 - Show all remaining goals
