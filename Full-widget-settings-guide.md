@@ -161,6 +161,10 @@ The options are as follows:
 - `sec` - Seconds
 - `s` - Seconds
 
+`Reset time subcommand alias:`
+Subcommand to reset the time to the amount of minutes set in `Start time:` when invoking the `!time` command
+By default: `reset`
+
 `Add time subcommand alias:`
 Subcommand to add time when invoking the `!time` command
 By default: `add` and `+`
