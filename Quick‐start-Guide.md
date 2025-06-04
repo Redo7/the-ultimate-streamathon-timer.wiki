@@ -163,7 +163,7 @@ You can add as many goals as you want, but there can only be one goal per amount
 > [!IMPORTANT]
 > It is recommended to add the widgets using the `!goal` `add` command for best results. If you have OBS open (with the widget added to the scene), you may experience issues if you're going to add the goals through the StreamElements overlay.
 
-### 1. Via Chat Commands _Recommended_
+### 1. Via Chat Commands _`*Recommended*`_
 1. Go to your Twitch chat.
 	- If you're a moderator who is setting the widget up for the streamer, you need to go to the streamer's chat, and make sure you have access to the relevant commands via the `Moderator commands:` field in the `Commands` group.
 2. Send the `!goal` `add` `<goal amount>` `<description>` command
