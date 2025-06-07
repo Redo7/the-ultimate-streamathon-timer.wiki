@@ -340,10 +340,13 @@ The amounts of points to add to the current goal counter when any of the listed 
 `Prime:`
 
 `Tip: (points per min. tip amount)`
+The amount of points to add per the `Min. Tip amount:` field
 
 `Cheer: (points per min. cheer amount)`
+The amount of points to add per the `Min. Cheer amount:` field
 
 `Raid: (points per min. raid amount)`
+The amount of points to add per the `Min. Raid amount:` field
 
 `Save Points`
 
@@ -355,7 +358,7 @@ The amounts of points to add to the current goal counter when any of the listed 
 
 The amount of seconds to add to the countdown when any of the listed events occur.
 
-`Follow:
+`Follow:`
 
 `Tier 1:`
 
