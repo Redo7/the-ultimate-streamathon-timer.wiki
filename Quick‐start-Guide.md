@@ -164,7 +164,11 @@ If you'd like to know how fractions exactly work within the widget, you can find
 You can add as many goals as you want, but there can only be one goal per amount (e.g. you can't have two goals with 20 points as the amount). And there are two ways to do it.
 
 > [!IMPORTANT]
-> It is recommended to add the widgets using the `!goal` `add` command for best results. If you have OBS open (with the widget added to the scene), you may experience issues if you're going to add the goals through the StreamElements overlay.
+> YOU CAN NOT HAVE ANY OTHER INSTANCE OF THE WIDGET OPEN ***ANYWHERE!***
+>
+> This includes: OBS browser sources, browser tabs, browser windows, anything where the widget may be loaded besides the one and only StreamElements overlay page, which you will use to add the goals.
+>
+> For that reason, it is recommended to add the widgets using the `!goal` `add` command for best results. If you do have more than one instance of the widget open, your goals will be added incorrectly, and the only ways around that are closing any other instances, or saving the **overlay** before you click the `add / update goal` button.
 
 ### 1. Via Chat Commands _`*Recommended*`_
 1. Go to your Twitch chat.
@@ -186,7 +190,7 @@ Repeat step `2` until you add all your goals.
 3. Find the `Goals` group
 4. In the `Goal amount: (points)` field put the amount of points you want the goal to have.
 5. In the `Goal text:` field add the description of the goal
-6. `THIS STEP IS REQUIRED IF YOU HAVE OBS OPEN!` - Click the `Save` button in the top right of the website
+6. `THIS STEP IS REQUIRED IF YOU HAVE OBS OR ANY OTHER INSTANCE OF THE WIDGET OPEN OPEN!` - Click the `Save` button in the top right of the website
 7. Click the `Add / Update Goal` to add it.
 	- If you want to edit a goal you've already added, simply put it's goal number in the `Goal amount: (points)` field. Input the new description in the `Goal text:` field. And click `Add / Update Goal` again.
 	- Deleting a goal is very similar. You just put it's goal number in the `Goal amount: (points)` field, and hit `Delete Goal`
