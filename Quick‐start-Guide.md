@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> YOU CAN NOT HAVE ANY OTHER INSTANCE OF THE WIDGET OPEN ***ANYWHERE!*** WHEN ADDING GOALS
+>
+> This includes: OBS browser sources, browser tabs, browser windows, anything where the widget may be loaded besides the one and only StreamElements overlay page, which you will use to add the goals.
+>
+> For that reason, it is recommended to add the widgets using the `!goal` `add` command for best results. If you do have more than one instance of the widget open, your goals will be added incorrectly, and the only ways around that are closing any other instances, or saving the **overlay** before you click the `add / update goal` button.
+
 Here is a quick list of the fields you need to change in order to get the widget running ASAP
 
 ### Contents:
@@ -164,7 +171,7 @@ If you'd like to know how fractions exactly work within the widget, you can find
 You can add as many goals as you want, but there can only be one goal per amount (e.g. you can't have two goals with 20 points as the amount). And there are two ways to do it.
 
 > [!IMPORTANT]
-> YOU CAN NOT HAVE ANY OTHER INSTANCE OF THE WIDGET OPEN ***ANYWHERE!***
+> YOU CAN NOT HAVE ANY OTHER INSTANCE OF THE WIDGET OPEN ***ANYWHERE!*** WHEN ADDING GOALS
 >
 > This includes: OBS browser sources, browser tabs, browser windows, anything where the widget may be loaded besides the one and only StreamElements overlay page, which you will use to add the goals.
 >
